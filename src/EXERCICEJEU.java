@@ -20,6 +20,7 @@ public class EXERCICEJEU {
 	        } else {
 	            System.out.println("No l'has encertat. El número correcte era: " + random);
 	        }
+	        //hola
 
 	        llegir.close();
 	    }    
